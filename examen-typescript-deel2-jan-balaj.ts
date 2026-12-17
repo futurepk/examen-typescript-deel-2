@@ -1,6 +1,6 @@
 // Examen TypeScript, deel 2: praktijk
-// Naam:
-// Datum:
+// Naam: Jan Balaj
+// Datum: 17/12/2026
 //
 // Hernoem dit bestand naar examen-typescript-deel2-voornaam-familienaam.ts
 //
